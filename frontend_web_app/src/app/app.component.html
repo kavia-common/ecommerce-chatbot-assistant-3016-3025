@@ -1,3 +1,16 @@
-<div class="container">
-  <h1>{{ title }}</h1>
+<div class="app-shell">
+  <!-- Top Navigation -->
+  <app-top-nav class="top-nav"></app-top-nav>
+
+  <!-- Content Area -->
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <app-sidebar class="surface"></app-sidebar>
+
+    <!-- Main Area: Chat + Recommendations -->
+    <div class="main-area" style="display:grid; grid-template-columns: 1fr 360px; gap:20px;">
+      <app-chat class="surface" style="min-height: 68dvh;"></app-chat>
+      <app-recommendations class="surface" style="min-height: 68dvh;"></app-recommendations>
+    </div>
+  </div>
 </div>

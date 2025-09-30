@@ -1,0 +1,27 @@
+<section class="chat">
+  <header class="chat-head">
+    <div class="title">
+      <h2>Assistant</h2>
+      <span class="badge">Online</span>
+    </div>
+    <p class="sub">Ask about products, deals, or get recommendations.</p>
+  </header>
+
+  <div class="thread">
+    <div *ngFor="let m of messages" class="msg" [class.user]="m.role==='user'" [class.bot]="m.role==='bot'">
+      <div class="avatar">{{ m.role==='user' ? '🙂' : '🤖' }}</div>
+      <div class="bubble">
+        <div class="text">{{ m.content }}</div>
+        <div class="time">{{ m.time }}</div>
+      </div>
+    </div>
+    <div #endRef></div>
+  </div>
+
+  <form class="composer" (submit)="$event.preventDefault(); send()">
+    <input [(ngModel)]="draft" name="draft" type="text" placeholder="Type your message..." [disabled]="sending" />
+    <button class="btn-primary" type="submit" [disabled]="sending || !draft.trim()">
+      {{ sending ? 'Sending...' : 'Send' }}
+    </button>
+  </form>
+</section>

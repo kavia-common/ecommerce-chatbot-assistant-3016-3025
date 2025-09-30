@@ -1,0 +1,49 @@
+.chat{
+  display:flex; flex-direction:column; height:100%;
+  padding:16px; border-radius: var(--radius);
+}
+
+.chat-head .title{ display:flex; align-items:center; gap:10px; }
+.chat-head h2{ font-size:18px; }
+.chat-head .sub{ color:#6b7280; margin-top:6px; }
+
+.thread{
+  flex:1; overflow:auto; padding:12px 6px; margin-top:8px; margin-bottom:12px;
+  background: linear-gradient(180deg, rgba(37,99,235,0.03), rgba(255,255,255,0.8));
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 12px;
+}
+
+.msg{ display:flex; align-items:flex-end; gap:10px; margin:12px 0; }
+.msg.user{ flex-direction: row-reverse; }
+.avatar{
+  width:36px; height:36px; display:grid; place-items:center; border-radius:12px;
+  background: rgba(37,99,235,0.12);
+}
+.msg.user .avatar{ background: rgba(245,158,11,0.18); }
+
+.bubble{
+  max-width: 70%;
+  background:#fff; border-radius: 14px; padding:10px 12px;
+  box-shadow: var(--shadow-sm); border:1px solid rgba(0,0,0,0.04);
+}
+.msg.user .bubble{
+  background: linear-gradient(180deg, rgba(245,158,11,0.08), #fff);
+  border-color: rgba(245,158,11,0.35);
+}
+.msg.bot .bubble{
+  background: linear-gradient(180deg, rgba(37,99,235,0.06), #fff);
+  border-color: rgba(37,99,235,0.25);
+}
+
+.text{ white-space: pre-wrap; line-height:1.45; }
+.time{ font-size:11px; color:#6b7280; margin-top:6px; }
+
+.composer{
+  display:flex; align-items:center; gap:10px;
+  background:#fff; border-radius:12px; padding:10px; border:1px solid rgba(0,0,0,0.06);
+}
+.composer input{
+  flex:1; padding:10px 12px; border-radius:10px; border:1px solid rgba(0,0,0,0.08);
+  outline:none;
+}

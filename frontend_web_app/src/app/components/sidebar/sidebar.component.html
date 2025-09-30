@@ -1,0 +1,20 @@
+<aside class="sidebar">
+  <div class="title">
+    <span>Categories</span>
+  </div>
+
+  <ul class="list">
+    <li *ngFor="let c of categories">
+      <button class="item"
+              [class.active]="selected()===c"
+              (click)="select(c)">
+        <span class="dot" [style.background]="selected()===c ? 'var(--color-secondary)' : 'rgba(37,99,235,0.35)'"></span>
+        <span>{{ c }}</span>
+      </button>
+    </li>
+  </ul>
+
+  <div class="hint">
+    Filter product suggestions by category. Your chat requests will adapt.
+  </div>
+</aside>

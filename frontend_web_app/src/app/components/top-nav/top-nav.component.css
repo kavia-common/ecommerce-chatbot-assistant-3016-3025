@@ -1,0 +1,28 @@
+.nav{
+  display:flex; align-items:center; justify-content:space-between;
+  height:64px; padding:0 20px;
+}
+
+.brand{ display:flex; align-items:center; gap:12px; color:#fff; }
+.logo{
+  width:36px; height:36px; display:grid; place-items:center;
+  background: rgba(255,255,255,0.18); border-radius:12px;
+  box-shadow: var(--shadow-sm);
+}
+.meta{ display:flex; flex-direction:column; line-height:1.1; }
+.meta strong{ font-size:15px; letter-spacing:0.2px; }
+.meta .sub{ opacity:0.9; font-size:12px; }
+
+.search{
+  flex:1; max-width:720px; display:flex; align-items:center; gap:8px; margin: 0 16px;
+}
+.search input{
+  flex:1; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.15); color:#fff; outline:none; backdrop-filter: blur(6px);
+}
+.search input::placeholder{ color: rgba(255,255,255,0.9); }
+.btn{
+  background: var(--color-secondary); color:#111827; padding:10px 14px; border-radius:10px; font-weight:600;
+}
+
+.actions{ display:flex; align-items:center; gap:10px; }

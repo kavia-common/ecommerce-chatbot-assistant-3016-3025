@@ -1,0 +1,20 @@
+<section class="rec">
+  <header class="rec-head">
+    <h3>Recommendations</h3>
+    <span class="count">{{ products().length }} items</span>
+  </header>
+
+  <div class="cards">
+    <article *ngFor="let p of products()" class="card">
+      <div class="thumb">{{ p.emoji }}</div>
+      <div class="info">
+        <div class="name">{{ p.name }}</div>
+        <div class="meta">
+          <span class="price">\${{ p.price }}</span>
+          <span class="rating">★ {{ p.rating }}</span>
+        </div>
+      </div>
+      <button class="add" (click)="addToCart(p)">Add</button>
+    </article>
+  </div>
+</section>

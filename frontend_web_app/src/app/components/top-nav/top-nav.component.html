@@ -1,0 +1,18 @@
+<header class="nav">
+  <div class="brand">
+    <div class="logo">💬</div>
+    <div class="meta">
+      <strong>Ocean Shop Assistant</strong>
+      <span class="sub">Smart recommendations</span>
+    </div>
+  </div>
+
+  <form class="search" (submit)="$event.preventDefault(); onSubmit()">
+    <input [(ngModel)]="term" name="q" type="search" placeholder="Search products, e.g. 'wireless headphones'" />
+    <button class="btn" type="submit">Search</button>
+  </form>
+
+  <div class="actions">
+    <span class="badge">Beta</span>
+  </div>
+</header>
